@@ -13,7 +13,7 @@ import javax.swing.*;
 public class Pruebas extends JFrame{
         public Pruebas(){
         setTitle("Hola");
-        setBounds(0,0,500,700);
+        setBounds(0,0,700,500);
         setLocationRelativeTo(null);
         JButton boton1 = new JButton("Click para explotar");
         add(boton1);
